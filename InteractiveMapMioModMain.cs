@@ -83,7 +83,7 @@ namespace InteractiveMapMod
             needCtrlMod = modPage.RegisterToggle("need_ctrl_mod", "Need CTRL to open", true, "Whether you need to hold control to use the open hotkey, when opening the map.");
             needCtrlMap = modPage.RegisterToggle("need_ctrl_map", "Need CTRL to close", true, "Whether you need to hold control to use the open hotkey, when closing the map.");
             keybindNeedsFocus = modPage.RegisterToggle("keybind_needs_focus", "Need focus to toggle", true, "If either the map or the game needs to be the focused window in order to use the switch hotkey.");
-            keyToOpen = modPage.RegisterKeybind("open_key", "Open Keybind", Key.Key_M, Gamepad_button.Btn_guide, description: "The keybind to open the map, used in conjunction with CTRL. Please only put letter and number keys here.");
+            keyToOpen = modPage.RegisterKeybind("open_key", "Open Keybind", Key.Key_M, description: "The keybind to open the map, used in conjunction with CTRL. Please only put letter and number keys here.");
         }
 
         private unsafe void Hooks()
