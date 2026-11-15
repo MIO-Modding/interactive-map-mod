@@ -5,7 +5,6 @@ using System.Diagnostics;
 using System.IO.Compression;
 using System.Runtime.InteropServices;
 using System.Text.Json;
-using static On.MioGame.On_Stream;
 
 namespace InteractiveMapMod
 {

@@ -1,0 +1,31 @@
+[config]
+schemaVersion = "0.0.1"
+
+[package]
+namespace = "InterestedSC2"
+name = "InteractiveMapMod"
+versionNumber = "1.0.1"
+description = "A mod for the interactive map"
+websiteUrl = "https://github.com/TheOmnipresence/interactive-map"
+containsNsfwContent = false
+[package.dependencies]
+MIOModding-ModdingAPI = "2.0.3"
+
+
+[build]
+icon = "./color-icon.png"
+readme = "./THUNDERSTORE_README.md"
+outdir = "./build"
+
+[[build.copy]]
+source = "./bin/InteractiveMapMod"
+target = ""
+
+
+[publish]
+repository = "https://thunderstore.io"
+communities = [ "mio-memories-in-orbit", ]
+[publish.categories]
+mio-memories-in-orbit = []
+
+
